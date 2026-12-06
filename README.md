@@ -425,6 +425,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/0200-number-of-islands) |
+| [0684-redundant-connection](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/0695-max-area-of-island) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -603,6 +604,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/0572-subtree-of-another-tree) |
 | [0617-merge-two-binary-trees](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/0617-merge-two-binary-trees) |
+| [0684-redundant-connection](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/0695-max-area-of-island) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0938-range-sum-of-bst](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/0938-range-sum-of-bst) |
@@ -669,6 +671,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0417-pacific-atlantic-water-flow](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/0417-pacific-atlantic-water-flow) |
 | [0617-merge-two-binary-trees](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/0617-merge-two-binary-trees) |
+| [0684-redundant-connection](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/0695-max-area-of-island) |
 | [0752-open-the-lock](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/0752-open-the-lock) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/0783-minimum-distance-between-bst-nodes) |
@@ -764,6 +767,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0133-clone-graph](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/0133-clone-graph) |
+| [0684-redundant-connection](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/0684-redundant-connection) |
 | [0997-find-the-town-judge](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/0997-find-the-town-judge) |
 ## Number Theory
 |  |
