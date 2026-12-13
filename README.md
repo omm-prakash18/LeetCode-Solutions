@@ -394,6 +394,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0239-sliding-window-maximum](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/0239-sliding-window-maximum) |
 | [0347-top-k-frequent-elements](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0621-task-scheduler](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/0621-task-scheduler) |
+| [0743-network-delay-time](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/0743-network-delay-time) |
 | [0973-k-closest-points-to-origin](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/1046-last-stone-weight) |
 | [1631-path-with-minimum-effort](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/1631-path-with-minimum-effort) |
@@ -624,6 +625,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0684-redundant-connection](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/0695-max-area-of-island) |
 | [0721-accounts-merge](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/0721-accounts-merge) |
+| [0743-network-delay-time](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/0743-network-delay-time) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0938-range-sum-of-bst](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/0938-range-sum-of-bst) |
 | [0993-cousins-in-binary-tree](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/0993-cousins-in-binary-tree) |
@@ -697,6 +699,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0684-redundant-connection](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/0695-max-area-of-island) |
 | [0721-accounts-merge](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/0721-accounts-merge) |
+| [0743-network-delay-time](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/0743-network-delay-time) |
 | [0752-open-the-lock](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/0752-open-the-lock) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0993-cousins-in-binary-tree](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/0993-cousins-in-binary-tree) |
@@ -797,6 +800,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0310-minimum-height-trees](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/0310-minimum-height-trees) |
 | [0399-evaluate-division](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/0399-evaluate-division) |
 | [0684-redundant-connection](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/0684-redundant-connection) |
+| [0743-network-delay-time](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/0743-network-delay-time) |
 | [0997-find-the-town-judge](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/0997-find-the-town-judge) |
 ## Number Theory
 |  |
@@ -824,6 +828,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0399-evaluate-division](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/0399-evaluate-division) |
+| [0743-network-delay-time](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/0743-network-delay-time) |
 ## Bellman–Ford Algorithm
 |  |
 | ------- |
@@ -835,5 +840,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dijkstra's Algorithm
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/0743-network-delay-time) |
 | [1631-path-with-minimum-effort](https://github.com/omm-prakash18/LeetCode-Solutions/tree/master/1631-path-with-minimum-effort) |
 <!---LeetCode Topics End-->
