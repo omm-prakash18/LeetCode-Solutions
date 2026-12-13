@@ -35,41 +35,37 @@ public:
         int n = accounts.size();
         DSU dsu(n);
 
-        
         unordered_map<string, int> emailToAcc;
-        for (int i = 0; i < n; ++i) {
-            for (int j = 1; j < static_cast<int>(accounts[i].size()); ++j) {
-                auto [it, inserted] = emailToAcc.emplace(accounts[i][j], i);
-                if (!inserted) {
-                    dsu.unite(i, it->second);
+        for (int i = 0; i < n; i++) {
+            for (int j = 1; j < accounts[i].size(); j++) {
+                string email = accounts[i][j];
+                if (emailToAcc.count(email)) {
+                    dsu.unite(i, emailToAcc[email]);
+                } else {
+                    emailToAcc[email] = i;
                 }
             }
         }
 
-       
-        vector<vector<string>> rootToEmails(n);
-        for (const auto& [email, accIdx] : emailToAcc) {
-            rootToEmails[dsu.find(accIdx)].push_back(email);
+        vector<vector<string>> groupedEmails(n);
+        for (auto& [email, idx] : emailToAcc) {
+            int root = dsu.find(idx);
+            groupedEmails[root].push_back(email);
         }
 
-        
-        vector<vector<string>> res;
-        for (int i = 0; i < n; ++i) {
-            if (rootToEmails[i].empty()) continue;
+        vector<vector<string>> ans;
+        for (int i = 0; i < n; i++) {
+            if (groupedEmails[i].empty()) continue;
 
-            sort(rootToEmails[i].begin(), rootToEmails[i].end());
+            sort(groupedEmails[i].begin(), groupedEmails[i].end());
 
-            vector<string> merged;
-            merged.reserve(rootToEmails[i].size() + 1);
-            merged.push_back(accounts[i][0]);
-            merged.insert(
-                merged.end(),
-                make_move_iterator(rootToEmails[i].begin()),
-                make_move_iterator(rootToEmails[i].end())
-            );
-            res.push_back(move(merged));
+            vector<string> merged = {accounts[i][0]};
+            for (const string& email : groupedEmails[i]) {
+                merged.push_back(email);
+            }
+            ans.push_back(merged);
         }
 
-        return res;
+        return ans;
     }
 };
